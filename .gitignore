@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*$py.class
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+__pypackages__/
+
+# Distribution / build
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Test / cache
+.pytest_cache/
+.mypy_cache/
+.coverage
+.cache/
+
+# Editor / OS
+.vscode/
+.history/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Blender backups / temp
+*.blend1
+*.blend2
+*.blend@
+*.blend_backup
+*.blend_prev
+*.blend_crc
+
+# Bytecode / compiled extensions
+*.so
+*.pyd
+
+# Local project files
+*.log
+*.sqlite
