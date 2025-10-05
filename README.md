@@ -1,9 +1,6 @@
 # CGMP
-#
-# ====================
-#
-# Overview
-# --------
+Overview
+--------
 CGMP (CG Modeling Pipeline) is a Blender add-on that provides a lightweight workflow for authoring, managing and exporting game-ready assets inside Blender. It builds upon two previous iterations of streamlining my modelling uproach, but now focusing on generalization for all types of assets and removing limitations on file structures (such as predefined collection structures and naming conventions).
 It implements an asset-vault model where assets live in a dedicated "vault" scene and proxies in the working scene represent those assets. Each instance can be dynamically transformed into the source assets, enabling local and seemless modification to the source assets. The add-on uses Geometry Nodes-backed proxy modifiers to switch between proxy instances and full asset geometry, supports hierarchical proxy chains, and automates common asset pipeline tasks (naming, material and UV standards, spawn/export, masking and morph baking).
 
@@ -55,19 +52,19 @@ Features
   - Depsgraph handler keeps proxy node inputs, attribute masks, virtual UV slots and collection colors synchronized across scene changes.
   - Automatic checks for node-group uniqueness and repair of missing attributes / UV mappings.
 
-# Requirements
-# -----------
-# - Blender 3.6.5
-#
-# Installation
-# ------------
-# Manual (recommended for development):
-# 1. Copy the `CGMP` folder into Blender's addons directory (or keep it in a development folder).
-# 2. In Blender: Edit → Preferences → Add-ons → Install... → select the ZIP file (if zipped) or enable the add-on from the list.
-# Notes:
-# - The package folder name is `CGMP` (the add-on registers panels under "CGMP Tools" in the 3D View).
-# - Compiled (.pyc / __pycache__) files were previously committed, remove them from Git and rely on .gitignore.
-#
-# License
-# -------
-# See the `LICENSE` file for details.
+Requirements
+-----------
+- Blender 3.6.5
+
+Installation
+------------
+Manual (recommended for development):
+1. Copy the `CGMP` folder into Blender's addons directory (or keep it in a development folder).
+2. In Blender: Edit → Preferences → Add-ons → Install... → select the ZIP file (if zipped) or enable the d-on from the list.
+Notes:
+- The package folder name is `CGMP` (the add-on registers panels under "CGMP Tools" in the 3D View).
+- Compiled (.pyc / __pycache__) files were previously committed, remove them from Git and rely on .gitignore.
+
+License
+-------
+See the `LICENSE` file for details.
